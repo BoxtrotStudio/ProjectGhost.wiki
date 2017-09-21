@@ -18,6 +18,6 @@ _more coming soon_
 * [Nice Boots](boots)
 * [Boomerang](boomerang)
 
-# API Basics
+# Game API
 
 _coming soon_

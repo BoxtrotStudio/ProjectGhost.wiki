@@ -7,6 +7,7 @@ This wiki contains both basic information about the game *AND* information about
 * [How to Play](tutorial)
 * [Game Modes](modes)
 * [Lore](lore)
+
 _more coming soon_
 
 ## Weapons/Characters
